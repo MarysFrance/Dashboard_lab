@@ -12,6 +12,12 @@ This project grew out of a real problem I face daily as a Laboratory Supervisor:
 
 ---
 
+## 🎥 Demonstração em vídeo | Video demo
+
+https://github.com/user-attachments/assets/02096df3-607e-4e34-a7be-07a518f79929
+
+---
+
 ## 📁 Estrutura | Structure
 
 O arquivo é organizado em abas temáticas por tipo de exame:
